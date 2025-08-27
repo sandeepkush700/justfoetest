@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .green {
+            height: 300px;
+            width: 300px;
+            border: 30px solid green;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .blue {
+            height: 200px;
+            width: 200px;
+            border: 30px solid rgb(47, 0, 128);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .pink {
+            height: 100px;
+            width: 100px;
+            border: 30px solid rgb(128, 0, 83);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="green">
+        <div class="blue">
+            <div class="pink"></div>
+        </div>
+    </div>
+
+</body>
+
+<script>
+    const green = document.querySelector('.green')
+    const blue = document.querySelector('.blue')
+    const pink = document.querySelector('.pink')
+
+    green.addEventListener('click', () => {
+        console.log("greenn")
+    }, false)
+    blue.addEventListener('click', (e) => {
+        e.stopPropagation()
+        console.log("blue")
+    }, false)
+    pink.addEventListener('click', (e) => {
+        e.stopPropagation()
+        console.log("Pink")
+    }, false)
+</script>
+
+</html>

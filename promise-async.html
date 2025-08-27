@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+
+<script>
+    //-----------Basic Promise---1
+
+    // function test() {
+    //     return new Promise((res, req) => {
+    //         res("resolve")
+    //     })
+    // }
+    // test().then((val) => {
+    //     console.log(val)
+    // })
+
+
+    // ---------Promise.all([])-------2
+
+    // const promise1 = Promise.resolve('promise1');
+    // const promise2 = new Promise((res, rej) => {
+    //     setTimeout(() => {
+    //         res("promise2")
+    //     }, 1000);
+    // });
+    // const promise3 = Promise.resolve('promise3');
+
+    // Promise.all([promise1, promise2, promise3]).then((val) => {
+    //     console.log(val)
+    // })
+
+
+    // ---------using Async Await--------3
+
+    async function test() {
+        const data = await getdata();
+        console.log(data)
+    }
+
+    function getdata() {
+        return new Promise((res, rej) => {
+            res('promise resolve')
+        })
+    }
+    test()
+
+</script>
+
+</html>

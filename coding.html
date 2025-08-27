@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    // find duplicate number in array--------1
+    function findduplicate(object) {
+        let find = {}
+        for (const element of object) {
+            if (find[element]) {
+                find[element] += 1
+            } else {
+                find[element] = 1
+            }
+        }
+        console.log(find)
+    }
+    let namedata = ['s', 'd', 'r', 's']
+    // findduplicate(namedata)
+
+
+    //----find duplicate character in sstring ----2
+
+    function findDup(object) {
+        let obj = {}
+        for (const element of object) {
+            if (obj[element]) {
+                obj[element] += 1
+            } else {
+                obj[element] = 1
+            }
+        }
+        console.log(obj)
+    }
+
+    let name = 'vivekkumar';
+    // findDup(name)
+
+    // -------find greater number in array-----------3
+
+    function find(object) {
+        let max = 0
+        for (const element of object) {
+            if (element > max) {
+                max = element
+            }
+        }
+        console.log(max)
+    }
+    let num = [10, 2, 30, 4, 5]
+    find(num)
+</script>
+
+</html>
